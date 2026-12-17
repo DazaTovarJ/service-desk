@@ -4,7 +4,7 @@
   "homepage": "https://dazatovarj.github.com/service-desk",
   "private": true,
   "dependencies": {
-    "firebase": "^13.1.0",
+    "firebase": "^13.5.1",
     "nanoid": "^6.0.2",
     "prop-types": "^15.8.1",
     "react": "^19.3.1",
